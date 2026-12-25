@@ -1,0 +1,22 @@
+# A short list of well-known ad and tracking domains.
+# Add a larger list of your choice for real coverage.
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+google-analytics.com
+adservice.google.com
+adnxs.com
+adsrvr.org
+amazon-adsystem.com
+criteo.com
+criteo.net
+outbrain.com
+taboola.com
+pubmatic.com
+rubiconproject.com
+openx.net
+casalemedia.com
+scorecardresearch.com
+quantserve.com
+moatads.com
+hotjar.com
