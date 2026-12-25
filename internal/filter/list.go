@@ -103,7 +103,7 @@ func readLine(line string, number int, report *Report, add func(string)) {
 
 func Normalize(text string) (string, error) {
 	text = strings.TrimSuffix(strings.TrimPrefix(strings.ToLower(text), "*."), ".")
-	if _, err := netip.ParseAddr(text); err == nil || text == "." {
+	if _, err := netip.ParseAddr(text); err == nil || strings.HasSuffix(text, ".") {
 		return "", ErrDomain
 	}
 	for at := range len(text) {
