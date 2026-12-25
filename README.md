@@ -65,7 +65,7 @@ ads.doubleclick.net	60	A	0.0.0.0
 
 ### Use it for the whole computer
 
-Resolvane never changes your DNS settings. Operating systems ask on port 53, so set `"listen": ["127.0.0.1:53"]`, start Resolvane and test it with `lookup -server 127.0.0.1:53`. Then set 127.0.0.1 as the DNS server of your network adapter in the system settings. To undo it, set the adapter back to automatic. While Resolvane is stopped, names will not resolve. It does not install itself as a service.
+Resolvane never changes your DNS settings. These steps have not been tested: Resolvane has only been run on other ports. Operating systems ask on port 53, so set `"listen": ["127.0.0.1:53"]`, start Resolvane and test it with `lookup -server 127.0.0.1:53`. Then set 127.0.0.1 as the DNS server of your network adapter in the system settings. To undo it, set the adapter back to automatic. While Resolvane is stopped, names will not resolve. It does not install itself as a service.
 
 ## Test
 
