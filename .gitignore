@@ -1,0 +1,13 @@
+node_modules/
+/bin/
+*.exe
+/internal/webui/dist/*
+!/internal/webui/dist/.gitkeep
+/web/screenshots/
+*.tsbuildinfo
+/resolvane.json
+/rules.json
+*.log
+.env*
+*.pem
+*.key
